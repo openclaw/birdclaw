@@ -26,7 +26,7 @@ The package is also published on npm:
 npm install -g birdclaw
 ```
 
-The npm and Homebrew installs retain the public Node.js `>=26.5.1 <27` contract. Use patched Node 26.12.1 or newer Node 26. Source development uses the checksum-pinned OpenClaw Bun `1.4.4-canary.1+191755ec1` build and keeps Node as a tested compatibility lane. See the [installation guide](https://birdclaw.sh/install.html) for setup and the [Bun canary reference](https://birdclaw.sh/bun-canary.html) for exact checksums, constraints, and rollback boundaries.
+The npm and Homebrew installs retain the public Node.js `>=26.5.1 <27` contract. Use Node 26.15.1 or later on the 26.x line and restart Birdclaw after upgrading. Source development uses the checksum-pinned OpenClaw Bun `1.4.4-canary.1+191755ec1` build and keeps Node as a tested compatibility lane. See the [installation guide](https://birdclaw.sh/install.html) for setup and the [Bun canary reference](https://birdclaw.sh/bun-canary.html) for exact checksums, constraints, and rollback boundaries.
 
 ## Quick start
 
