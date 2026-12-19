@@ -32,7 +32,7 @@ Bun 1.4 is the first release line after Bun's Zig-to-Rust port. It preserves Bun
 
 ### Node contract
 
-The npm and Homebrew package remains a Node CLI with `#!/usr/bin/env node` and `engines.node: >=26.5.1 <27`. CI runs Node coverage and builds on the maintained Node 26 version in `.node-version`, and installed-package smoke uses that patched Node 26 version as well as the exact Bun binary. The public `>=26.5.1 <27` range remains a compatibility contract, not a security recommendation: use Node 26.12.1 or newer patched Node 26.
+The npm and Homebrew package remains a Node CLI with `#!/usr/bin/env node` and `engines.node: >=26.5.1 <27`. CI runs Node coverage and builds on the maintained Node 26 version in `.node-version`, and installed-package smoke uses that patched Node 26 version as well as the exact Bun binary. For the current Node 26 security recommendation, see the [installation guide](./install.md#requirements).
 
 Bun is identified through `process.versions.bun` and its own exact revision, independently of its reported Node compatibility version.
 

@@ -9,7 +9,7 @@ The published `birdclaw` package is a Node CLI plus a local web app. Source deve
 
 ## Requirements
 
-- **Homebrew/npm runtime:** Node.js `>=26.5.1 <27`; use patched Node `26.12.1` or newer Node 26
+- **Homebrew/npm runtime:** Node.js `>=26.5.1 <27`. For [CVE-2026-143945](https://nodejs.org/en/blog/vulnerability/december-2026-json-parse-vulnerability), update to Node.js `26.15.1` or later on the 26.x line and restart Birdclaw.
 - **Source toolchain:** the exact OpenClaw Bun `1.4.4-canary.1+191755ec1` recorded in `toolchains/bun-canary.conf`
 - **Source bootstrap:** `curl`, `unzip`, and either macOS arm64 or Linux x64
 - **macOS** is recommended for archive autodiscovery (Spotlight `mdfind`); Linux works for everything else
