@@ -2,6 +2,8 @@
 
 ## 0.16.4 - Unreleased
 
+- Require a seven-day minimum age when Bun selects new npm dependency versions. Frozen installs continue to use the committed lockfile.
+
 - Refresh the checksum-pinned OpenClaw Bun build to `9debcc4b9`, with the matching WebKit `3357f9d63e` release.
 
 ## 0.16.3 - 2026-10-24
